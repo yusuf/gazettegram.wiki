@@ -3,9 +3,11 @@ Welcome to the gazettegram wiki!
 # Getting Started
 ## Requirements
 * Linux Server, sudo privilege, git
-* Python 3
-* Sqlite 3
-* Telegram bot
+* Telegram Bot
+* Chat-ID (Channel, User, etc)
+* Python 3 / Sqlite 3
+* Python : request, bs4
+
 ## Installation
 ### Python 3 (ubuntu server)
 `sudo apt-get update`
