@@ -24,7 +24,11 @@ Welcome to the gazettegram wiki!
 
 `source env/bin/activate`
 
-`pip3 install -r requirements.txt`
+`pip3 install flask`
+
+`pip3 install python-telegram-bot`
+
+`pip3 install requests`
 
 ### Allow port 5000
 
