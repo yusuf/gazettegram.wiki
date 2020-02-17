@@ -10,7 +10,7 @@ Welcome to the gazettegram wiki!
 ### Python 3 (ubuntu server)
 `sudo apt-get update`
 
-`sudo apt-get install python3-pip python3-dev git nginx`
+`sudo apt-get install python3-pip python3-dev git`
 
 `python3 --version`
 
@@ -22,13 +22,16 @@ Welcome to the gazettegram wiki!
 
 `pip3 install requests`
 
-`python3 tg_jobs.py`
 ## Config
 create a bot
 create a channel
 make bot the admin of the channel and say hi to got via channel
 get the chat-id of the channel via api call details /getUpdates
 update the config-file
+
+## Test
+
+`python3 tg_jobs.py`
 
 ## Schedule
 Use cron job
