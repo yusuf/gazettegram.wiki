@@ -18,21 +18,20 @@ Welcome to the gazettegram wiki!
 
 `cd gazettegram`
 
-`sudo pip3 install virtualenv`
-
-`virtualenv env`
-
-`source env/bin/activate`
-
-`pip3 install flask`
-
-`pip3 install python-telegram-bot`
+`pip3 install bs4`
 
 `pip3 install requests`
 
-### Allow port 5000
-
-`python3 gazette.py`
+`python3 tg_jobs.py`
 ## Config
+create a bot
+create a channel
+make bot the admin of the channel and say hi to got via channel
+get the chat-id of the channel via api call details /getUpdates
+update the config-file
+
+## Schedule
+Use cron job
+
 # References
 * https://core.telegram.org/bots/api
