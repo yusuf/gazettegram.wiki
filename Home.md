@@ -25,11 +25,11 @@ Welcome to the gazettegram wiki!
 `pip3 install requests`
 
 ## Config
-create a bot
-create a channel
-make bot the admin of the channel and say hi to got via channel
-get the chat-id of the channel via api call details /getUpdates
-update the config-file
+* create a bot
+* create a channel
+* make bot the admin of the channel and say hi to got via channel
+* get the chat-id of the channel via api call details /getUpdates
+* update the config-file
 
 ## Test
 
