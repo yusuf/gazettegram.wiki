@@ -2,7 +2,7 @@ Welcome to the gazettegram wiki!
 
 # Getting Started
 ## Requirements
-* Linux Server, sudo privilege
+* Linux Server, sudo privilege, git
 * Python 3
 * Sqlite 3
 * Telegram bot
@@ -10,14 +10,25 @@ Welcome to the gazettegram wiki!
 ### Python 3 (ubuntu server)
 `sudo apt-get update`
 
-`sudo apt install software-properties-common`
+`sudo apt-get install python3-pip python3-dev git nginx`
 
-`sudo add-apt-repository ppa:deadsnakes/ppa`
+`python3 --version`
 
-`sudo apt install python3.7`
+`git clone https://github.com/kudanai/gazettegram.git`
 
-`python3.7 --version`
+`cd gazettegram`
 
+`sudo pip3 install virtualenv`
+
+`virtualenv env`
+
+`source env/bin/activate`
+
+`pip3 install -r requirements.txt`
+
+### Allow port 5000
+
+`python3 gazette.py`
 ## Config
 # References
 * https://core.telegram.org/bots/api
